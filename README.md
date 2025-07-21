@@ -7,6 +7,8 @@
 
 *Our group utilized advanced Python techniques and data analysis methodologies, such as pre-processing, feature engineering, sentiment analysis, and data visualization, all within AI4ALL's AI4ALL Ignite accelerator program.*
 
+*Full Powerpoint Presentation: [ChatGPT-4 Twitter Discourse](https://www.canva.com/design/DAGXDqXfCbQ/eiM_QP8cWct8QeRzEy1NeQ/view?utm_content=DAGXDqXfCbQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h1f64487f63)*
+
 
 ## Problem Statement <!--- do not change this line -->
 
